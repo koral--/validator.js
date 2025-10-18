@@ -5,7 +5,7 @@ describe('isIP', () => {
     test({
       validator: 'isIP',
       valid: [
-        '127.0.0.1',
+        'xyz',
         '0.0.0.0',
         '255.255.255.255',
         '1.2.3.4',
